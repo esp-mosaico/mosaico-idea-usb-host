@@ -1,0 +1,12 @@
+version: "0.1.0"
+description: ESP-Mosaico 480x480 CO5300 OLED display and touch adapter for esp-gsp
+url: https://github.com/esp-mosaico/mosaico-idea-usb-host
+repository: https://github.com/esp-mosaico/mosaico-idea-usb-host.git
+issues: https://github.com/esp-mosaico/mosaico-idea-usb-host/issues
+license: Apache-2.0
+targets:
+  - esp32s31
+dependencies:
+  idf: ">=6.2"
+  espressif/esp-gsp: "==1.5.1"
+  lvgl/lvgl: "==9.5.0"

@@ -1,0 +1,13 @@
+version: "0.1.0"
+description: Safe SPI-NAND LittleFS mount coexisting with ESP-Mosaico Vibe Mode plus cached media index
+url: https://github.com/esp-mosaico/mosaico-idea-usb-host
+repository: https://github.com/esp-mosaico/mosaico-idea-usb-host.git
+issues: https://github.com/esp-mosaico/mosaico-idea-usb-host/issues
+license: Apache-2.0
+targets:
+  - esp32s31
+dependencies:
+  idf: ">=6.2"
+  joltwallet/littlefs: "==1.23.0"
+  espressif/spi_nand_flash: "==1.4.4"
+  espressif/dhara: "==1.1.0"

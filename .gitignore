@@ -1,0 +1,9 @@
+build/
+build-*/
+managed_components/
+.codex-runs/
+design/out/
+design/node_modules/
+__pycache__/
+.gateway/
+dependencies.lock

@@ -1,0 +1,11 @@
+version: "0.1.0"
+description: Non-blocking Wi-Fi STA state machine with Vibe Mode sysmeta/shared credential inheritance, mDNS and SNTP
+url: https://github.com/esp-mosaico/mosaico-idea-usb-host
+repository: https://github.com/esp-mosaico/mosaico-idea-usb-host.git
+issues: https://github.com/esp-mosaico/mosaico-idea-usb-host/issues
+license: Apache-2.0
+targets:
+  - esp32s31
+dependencies:
+  idf: ">=6.2"
+  espressif/mdns: "==1.12.0"

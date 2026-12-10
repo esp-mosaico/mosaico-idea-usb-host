@@ -1,0 +1,12 @@
+version: "0.1.0"
+description: Standalone Ogg Opus recorder/player and MP3/WAV decoder plus audio file metadata inspector
+url: https://github.com/esp-mosaico/mosaico-idea-usb-host
+repository: https://github.com/esp-mosaico/mosaico-idea-usb-host.git
+issues: https://github.com/esp-mosaico/mosaico-idea-usb-host/issues
+license: Apache-2.0
+targets:
+  - esp32s31
+dependencies:
+  idf: ">=6.2"
+  espressif/esp_audio_codec: "==2.5.0"
+  espressif/media_lib_sal: "==1.0.2"

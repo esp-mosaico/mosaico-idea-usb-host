@@ -1,0 +1,10 @@
+version: "0.1.0"
+description: ESP32-S31 hardware JPEG encoder/decoder and PPA scale/crop/mirror helper with aligned PSRAM allocators
+url: https://github.com/esp-mosaico/mosaico-idea-usb-host
+repository: https://github.com/esp-mosaico/mosaico-idea-usb-host.git
+issues: https://github.com/esp-mosaico/mosaico-idea-usb-host/issues
+license: Apache-2.0
+targets:
+  - esp32s31
+dependencies:
+  idf: ">=6.2"

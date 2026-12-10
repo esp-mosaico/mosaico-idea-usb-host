@@ -1,0 +1,198 @@
+{
+  "en": {
+    "common": {
+      "cancel": "Cancel", "ok": "OK", "delete": "Delete", "save": "Save", "saved": "Saved", "start": "Start",
+      "stop": "Stop", "clear": "Clear", "on": "On", "off": "Off", "back": "Back", "more": "More",
+      "nand_full": "Board storage is full", "nand_missing": "Board storage unavailable", "empty": "Nothing here yet",
+      "delete_q": "Delete it?", "delete_body": "This can't be undone."
+    },
+    "home": {
+      "title": "USB Host", "hint": "Plug in a USB device", "adapter": "Through the USB-C to A adapter",
+      "devices": "devices", "inspect_all": "Inspect"
+    },
+    "kind": {
+      "keyboard": "Keyboard", "mouse": "Mouse", "gamepad": "Gamepad", "camera": "Camera", "audio": "Headset",
+      "drive": "USB drive", "midi": "MIDI keys", "hub": "Hub", "other": "Device", "inspect": "Inspector",
+      "library": "Library"
+    },
+    "insert": {
+      "keyboard": "Plug in a keyboard", "mouse": "Plug in a mouse", "gamepad": "Plug in a gamepad",
+      "camera": "Plug in a camera", "audio": "Plug in a headset or mic", "drive": "Plug in a USB drive",
+      "midi": "Plug in a MIDI keyboard", "any": "Plug in any device", "library": "Photos, notes and recordings"
+    },
+    "app": {
+      "typewriter": {"name": "Typewriter", "desc": "Notes saved on the board"},
+      "piano": {"name": "Key piano", "desc": "Letter keys play notes"},
+      "paint": {"name": "Paint", "desc": "Draw with the mouse"},
+      "game": {"name": "Comet", "desc": "Dodge rocks; hits rumble"},
+      "padtest": {"name": "Pad test", "desc": "Buttons and sticks, live"},
+      "camera": {"name": "Camera", "desc": "Preview and take photos"},
+      "mirror": {"name": "Mirror", "desc": "Full-screen, mirrored"},
+      "lapse": {"name": "Time-lapse", "desc": "A photo every few seconds"},
+      "gallery": {"name": "Gallery", "desc": "Photos on the board"},
+      "recorder": {"name": "Recorder", "desc": "Record with the USB mic"},
+      "monitor": {"name": "Monitor", "desc": "Board mic into the headset"},
+      "tuner": {"name": "Tuner", "desc": "Tune a guitar"},
+      "playback": {"name": "Playback", "desc": "Recordings on the headset"},
+      "files": {"name": "Files", "desc": "Browse, view and play"},
+      "copy": {"name": "Copy to drive", "desc": "Photos, recordings, notes"},
+      "synth": {"name": "Synth", "desc": "Plays on the board speaker"},
+      "inspect": {"name": "Inspector", "desc": "What each device is"},
+      "notes": {"name": "Notes", "desc": "Written on the typewriter"}
+    },
+    "status": {"ready": "Ready", "starting": "Starting", "unsupported": "Not supported", "error": "Error"},
+    "reason": {
+      "uac2": "USB Audio 2.0 only; needs 1.0", "no_mjpeg": "No MJPEG or YUY2 video",
+      "fs_only": "Behind a hub, so Full-speed", "filesystem": "Not FAT or exFAT",
+      "class": "No driver for this device", "power": "Asks for more than 500 mA", "driver": "Its driver refused it"
+    },
+    "speed": {"low": "Low-speed", "full": "Full-speed", "high": "High-speed"},
+    "bus": {
+      "off": "USB host off", "idle": "Nothing plugged in", "high": "High-speed", "full": "Full-speed",
+      "switching": "Switching speed", "hub_note": "A hub runs everything at Full-speed",
+      "overcurrent": "The port shut off: too much current"
+    },
+    "card": {"title": "Plugged in", "open": "Open", "inspect": "Inspect", "later": "Later",
+             "none": "No app for this device yet", "gone": "Unplugged"},
+    "insp": {
+      "title": "Inspector", "vidpid": "VID:PID", "class": "Class", "speed": "Speed", "power": "Asks",
+      "ifaces": "Interfaces", "where": "Port", "board_port": "Board port", "hub_port": "Hub port", "usb": "USB",
+      "live": "Live input", "battery": "Battery", "draw": "Drawing", "charging": "Charging", "maker": "Maker",
+      "none": "Plug in a device to see it here", "total": "Total asked", "limit": "of 500 mA"
+    },
+    "cls": {"hid": "HID", "audio": "Audio", "video": "Video", "msc": "Storage", "hub": "Hub", "vendor": "Vendor",
+            "midi": "MIDI", "other": "Other"},
+    "tw": {"new": "New", "empty": "Start typing on the keyboard", "chars": "chars", "list": "Notes",
+           "esc": "Esc saves and leaves"},
+    "pi": {"hint": "Keys A to K, W E T Y U for sharps", "octave": "Octave", "mouse": "Or tap the keys"},
+    "pa": {"hint": "Left draws, right erases, wheel sizes", "size": "Size", "saved": "Saved to Gallery"},
+    "gm": {"start": "Press A to start", "over": "Game over", "score": "Score", "best": "Best",
+           "touch": "Or tap to start"},
+    "pt": {"hint": "Press any button", "rumble": "Rumble", "sticks": "Sticks", "triggers": "Triggers"},
+    "cam": {"shoot": "Shoot", "saved": "Saved to Gallery", "starting": "Starting the camera",
+            "error": "The camera stopped", "res": "Resolution", "fps": "fps", "mirror": "Mirror"},
+    "lp": {"every": "Every", "frames": "frames", "sec": "s", "running": "Shooting", "last": "Last"},
+    "ga": {"empty": "No photos yet", "delete_q": "Delete this photo?", "drawing": "Drawing", "lapse": "Time-lapse"},
+    "au": {
+      "rec": "Record", "rec_saved": "Recording saved", "level": "Level", "from": "From", "to": "To",
+      "board_mic": "Board mic", "usb_mic": "USB mic", "board_spk": "Board speaker", "usb_spk": "Headset",
+      "tune_hint": "Play one string", "flat": "Flat", "sharp": "Sharp", "in_tune": "In tune",
+      "no_rec": "No recordings yet", "volume": "Volume", "monitoring": "Listening", "no_mic": "Plug in a USB mic"
+    },
+    "dr": {"reading": "Reading the drive", "empty": "Empty folder", "free": "free", "copying": "Copying",
+           "copied": "Copied", "copy_failed": "Copy failed", "copy_all": "Copy all", "items": "items",
+           "to_folder": "Into the USB_HOST folder", "unreadable": "Can't open this file"},
+    "sy": {"sine": "Sine", "square": "Square", "saw": "Saw", "triangle": "Triangle", "hint": "Play the MIDI keys"},
+    "set": {
+      "title": "Settings", "wifi": "Wi-Fi", "language": "Language", "brightness": "Brightness", "about": "About",
+      "vibe": "Vibe Mode", "vibe_q": "Restart into Vibe Mode?", "vibe_body": "Use it to reinstall apps.",
+      "storage": "Board storage", "free": "free", "device": "Name", "firmware": "Firmware", "ip": "IP",
+      "lang_en": "English", "lang_zh": "中文"
+    },
+    "wifi": {
+      "scanning": "Scanning", "join": "Join", "joining": "Joining", "joined": "Connected", "fail_pw": "Wrong password",
+      "fail_nf": "Network not found", "fail_other": "Couldn't join", "forget": "Forget", "forget_q": "Forget this network?",
+      "forget_body": "Stays offline until you pick one.", "password": "Password", "offline": "Offline",
+      "none": "No networks found", "kbd_hint": "Type on the USB keyboard", "show": "Show", "hide": "Hide",
+      "short": "At least 8 characters", "found": "networks", "open": "Open", "secured": "Secured"
+    }
+  },
+  "zh": {
+    "common": {
+      "cancel": "取消", "ok": "确定", "delete": "删除", "save": "保存", "saved": "已保存", "start": "开始",
+      "stop": "停止", "clear": "清空", "on": "开", "off": "关", "back": "返回", "more": "更多",
+      "nand_full": "板上存储已满", "nand_missing": "板上存储不可用", "empty": "这里还没有内容",
+      "delete_q": "要删除吗？", "delete_body": "删除后无法恢复。"
+    },
+    "home": {
+      "title": "USB 主机", "hint": "插入一个 USB 设备", "adapter": "经 USB-C 转 A 转接头",
+      "devices": "个设备", "inspect_all": "检查"
+    },
+    "kind": {
+      "keyboard": "键盘", "mouse": "鼠标", "gamepad": "手柄", "camera": "摄像头", "audio": "耳机",
+      "drive": "U 盘", "midi": "MIDI 键盘", "hub": "集线器", "other": "设备", "inspect": "设备检查",
+      "library": "资料库"
+    },
+    "insert": {
+      "keyboard": "插入键盘", "mouse": "插入鼠标", "gamepad": "插入手柄",
+      "camera": "插入摄像头", "audio": "插入耳机或麦克风", "drive": "插入 U 盘",
+      "midi": "插入 MIDI 键盘", "any": "插入任意设备", "library": "照片、笔记和录音"
+    },
+    "app": {
+      "typewriter": {"name": "打字机", "desc": "写的笔记存在板子里"},
+      "piano": {"name": "键盘钢琴", "desc": "字母键当琴键"},
+      "paint": {"name": "画板", "desc": "用鼠标画画"},
+      "game": {"name": "彗星", "desc": "躲开陨石，撞上会震动"},
+      "padtest": {"name": "手柄测试", "desc": "按键和摇杆实时显示"},
+      "camera": {"name": "相机", "desc": "预览和拍照"},
+      "mirror": {"name": "镜子", "desc": "全屏镜像画面"},
+      "lapse": {"name": "延时摄影", "desc": "每隔几秒拍一张"},
+      "gallery": {"name": "相册", "desc": "板里的照片"},
+      "recorder": {"name": "录音机", "desc": "用 USB 麦克风录音"},
+      "monitor": {"name": "监听", "desc": "板载麦克风送到耳机"},
+      "tuner": {"name": "调音器", "desc": "给吉他调音"},
+      "playback": {"name": "回放", "desc": "在耳机上听录音"},
+      "files": {"name": "文件", "desc": "浏览、看图和播放"},
+      "copy": {"name": "拷到 U 盘", "desc": "照片、录音和笔记"},
+      "synth": {"name": "合成器", "desc": "用板载喇叭发声"},
+      "inspect": {"name": "设备检查", "desc": "看看每个设备是什么"},
+      "notes": {"name": "笔记", "desc": "打字机写的内容"}
+    },
+    "status": {"ready": "可用", "starting": "启动中", "unsupported": "不支持", "error": "出错"},
+    "reason": {
+      "uac2": "只支持 USB Audio 2.0，主机用 1.0", "no_mjpeg": "没有 MJPEG 或 YUY2 画面",
+      "fs_only": "接在集线器后，降为全速", "filesystem": "不是 FAT 或 exFAT 格式",
+      "class": "还不支持这类设备", "power": "申报耗电超过 500 mA", "driver": "驱动无法打开它"
+    },
+    "speed": {"low": "低速", "full": "全速", "high": "高速"},
+    "bus": {
+      "off": "USB 主机未启动", "idle": "未插入设备", "high": "高速", "full": "全速",
+      "switching": "正在切换速度", "hub_note": "接了集线器，全部设备降为全速",
+      "overcurrent": "电流过大，端口已断电"
+    },
+    "card": {"title": "已插入", "open": "打开", "inspect": "检查", "later": "稍后",
+             "none": "这个设备暂时没有可用的应用", "gone": "已拔出"},
+    "insp": {
+      "title": "设备检查", "vidpid": "VID:PID", "class": "类别", "speed": "速度", "power": "申报",
+      "ifaces": "接口", "where": "位置", "board_port": "板上的口", "hub_port": "集线器口", "usb": "USB",
+      "live": "实时输入", "battery": "电池", "draw": "耗电", "charging": "充电中", "maker": "厂商",
+      "none": "插入设备后会显示在这里", "total": "申报总计", "limit": "上限 500 mA"
+    },
+    "cls": {"hid": "HID", "audio": "音频", "video": "视频", "msc": "存储", "hub": "集线器", "vendor": "厂商自定义",
+            "midi": "MIDI", "other": "其他"},
+    "tw": {"new": "新建", "empty": "在键盘上开始打字", "chars": "字", "list": "笔记",
+           "esc": "按 Esc 保存并退出"},
+    "pi": {"hint": "A 到 K 是白键，W E T Y U 是黑键", "octave": "八度", "mouse": "也可以直接点琴键"},
+    "pa": {"hint": "左键画，右键擦，滚轮调粗细", "size": "粗细", "saved": "已存到相册"},
+    "gm": {"start": "按 A 开始", "over": "游戏结束", "score": "得分", "best": "最高",
+           "touch": "也可以点屏幕开始"},
+    "pt": {"hint": "按任意键", "rumble": "震动", "sticks": "摇杆", "triggers": "扳机"},
+    "cam": {"shoot": "拍照", "saved": "已存到相册", "starting": "正在打开摄像头",
+            "error": "摄像头停止了", "res": "分辨率", "fps": "帧", "mirror": "镜像"},
+    "lp": {"every": "间隔", "frames": "张", "sec": "秒", "running": "正在拍摄", "last": "最新"},
+    "ga": {"empty": "还没有照片", "delete_q": "删除这张照片？", "drawing": "画作", "lapse": "延时摄影"},
+    "au": {
+      "rec": "录音", "rec_saved": "录音已保存", "level": "音量", "from": "输入", "to": "输出",
+      "board_mic": "板载麦克风", "usb_mic": "USB 麦克风", "board_spk": "板载喇叭", "usb_spk": "耳机",
+      "tune_hint": "拨一根弦", "flat": "偏低", "sharp": "偏高", "in_tune": "音准",
+      "no_rec": "还没有录音", "volume": "音量", "monitoring": "监听中", "no_mic": "插入 USB 麦克风"
+    },
+    "dr": {"reading": "正在读取 U 盘", "empty": "空文件夹", "free": "可用", "copying": "正在拷贝",
+           "copied": "拷贝完成", "copy_failed": "拷贝失败", "copy_all": "全部拷贝", "items": "项",
+           "to_folder": "拷到 USB_HOST 文件夹", "unreadable": "无法打开这个文件"},
+    "sy": {"sine": "正弦", "square": "方波", "saw": "锯齿", "triangle": "三角", "hint": "弹 MIDI 键盘"},
+    "set": {
+      "title": "设置", "wifi": "Wi-Fi", "language": "语言", "brightness": "亮度", "about": "关于",
+      "vibe": "Vibe Mode", "vibe_q": "重启进入 Vibe Mode？", "vibe_body": "用来重新安装应用。",
+      "storage": "板上存储", "free": "可用", "device": "名称", "firmware": "固件", "ip": "IP",
+      "lang_en": "English", "lang_zh": "中文"
+    },
+    "wifi": {
+      "scanning": "正在扫描", "join": "加入", "joining": "正在加入", "joined": "已连接", "fail_pw": "密码错误",
+      "fail_nf": "找不到这个网络", "fail_other": "无法加入", "forget": "忽略", "forget_q": "忽略这个网络？",
+      "forget_body": "选择新网络前不会联网。", "password": "密码", "offline": "未联网",
+      "none": "没有找到网络", "kbd_hint": "可以用 USB 键盘输入", "show": "显示", "hide": "隐藏",
+      "short": "至少 8 位", "found": "个网络", "open": "开放", "secured": "加密"
+    }
+  }
+}

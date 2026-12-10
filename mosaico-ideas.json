@@ -1,0 +1,61 @@
+{
+  "schema": "mosaico-ideas/project-release/1",
+  "project": {
+    "title": "USB 主机",
+    "content_type": "software",
+    "category_id": 30,
+    "boards": [],
+    "tags": [
+      "usb-host",
+      "uvc",
+      "uac",
+      "hid",
+      "midi",
+      "msc",
+      "camera",
+      "synth",
+      "tuner",
+      "gamepad",
+      "inspector",
+      "tools"
+    ],
+    "external_links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/esp-mosaico/mosaico-idea-usb-host",
+        "platform": "github"
+      }
+    ]
+  },
+  "firmware": "build/usb_host-system-update.irisfw",
+  "website": {
+    "readme": "website/README.md",
+    "changelog": "website/CHANGELOG.md",
+    "covers": [
+      "website/covers/cover-hero.png",
+      "website/covers/cover-creative.png",
+      "website/covers/cover-audio-midi.png",
+      "website/covers/cover-play-storage.png",
+      "website/covers/cover-inspector.png"
+    ]
+  },
+  "device": {
+    "default_locale": "zh-CN",
+    "presentations": {
+      "zh-CN": {
+        "mode": "generate",
+        "name": "USB 主机",
+        "description": "ESP-Mosaico USB主机工具箱：支持键鼠、手柄、MIDI、摄像头、UAC1声卡与U盘。",
+        "font": "device/NotoSansSC-Idea.otf",
+        "icon": "device/icon.png"
+      },
+      "en": {
+        "mode": "generate",
+        "name": "USB Host",
+        "description": "18-in-1 USB Host workbench: keyboard, mouse, gamepad, MIDI synth, UVC camera, UAC1 audio & USB drive.",
+        "font": "ui/fonts/MosaicoText.ttf",
+        "icon": "device/icon.png"
+      }
+    }
+  }
+}

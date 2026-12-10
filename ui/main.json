@@ -1,0 +1,12 @@
+{
+  "screen": "main",
+  "w": 480, "h": 480,
+  "screen_bg": "#000000",
+  "swipe": false,
+  "objects": [{
+    "type": "image", "parent": -1, "name": "surface",
+    "x": 0, "y": 0, "w": 480, "h": 480,
+    "image": "assets/surface.png", "codec": "raw", "fit": "stretch",
+    "bind": "surface", "bind_target": "resource"
+  }]
+}

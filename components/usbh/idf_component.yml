@@ -1,0 +1,16 @@
+version: "0.1.0"
+description: ESP32-S31 USB Host stack (HID, XInput, MIDI, UVC MJPEG/YUY2, UAC1 audio, FAT32 MSC, hubs) with build-time S31 adaptations
+url: https://github.com/esp-mosaico/mosaico-idea-usb-host
+repository: https://github.com/esp-mosaico/mosaico-idea-usb-host.git
+issues: https://github.com/esp-mosaico/mosaico-idea-usb-host/issues
+license: Apache-2.0
+targets:
+  - esp32s31
+dependencies:
+  idf: ">=6.2"
+  # USB host stack and class drivers (all list esp32s31).
+  espressif/usb: "==1.6.0"
+  espressif/usb_host_hid: "==1.2.1"
+  espressif/usb_host_uvc: "==2.6.0"
+  espressif/usb_host_uac: "==1.5.0"
+  espressif/usb_host_msc: "==1.3.0"

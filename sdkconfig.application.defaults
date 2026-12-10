@@ -1,0 +1,2 @@
+# Keep the generated fallback bootloader within the retained 24 KiB slot.
+CONFIG_BOOTLOADER_LOG_LEVEL_NONE=y
